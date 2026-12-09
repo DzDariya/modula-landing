@@ -15,6 +15,10 @@
 [![GitHub](https://img.shields.io/badge/📦_Исходники-GitHub-cccccc?style=flat-square)](https://github.com/DzDariya/modula-landing)
 [![Stack](https://img.shields.io/badge/Стек-HTML--CSS--JS-b8a4e0?style=flat-square)](https://github.com/DzDariya/modula-landing)
 
+## 📸 Как выглядит
+
+<a href="https://dzdariya.github.io/modula-landing/"><img src="assets/preview.png" alt="MODULA — лендинг студии чат-ботов и Mini Apps" width="100%"></a>
+
 ## ✨ Возможности
 - Сценарные секции с примерами: автоответ бота, каталог в Mini App, путь «Выбор → Заказ → Данные»
 - Якорная навигация (Ситуации · Решения · Этапы · Контакты) с плавной прокруткой
